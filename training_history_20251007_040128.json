@@ -1,0 +1,91 @@
+{
+  "current_iteration": 2,
+  "training_history": [
+    {
+      "stage": "gai_baseline",
+      "training_success": 0.2375,
+      "test_success": 0.1,
+      "episodes": 400,
+      "files": {
+        "training_file": "training_data/gai_baseline_20251007_040123.json",
+        "config_file": "configs/gai_baseline_config_20251007_040123.json",
+        "model_file": "maze_models/gai_baseline_model_20251007_040123.pkl"
+      },
+      "timestamp": "20251007_040123"
+    },
+    {
+      "stage": "gai_baseline",
+      "training_success": 0.615,
+      "test_success": 0.1,
+      "episodes": 200,
+      "files": {
+        "training_file": "training_data/gai_baseline_20251007_040124.json",
+        "config_file": "configs/gai_baseline_config_20251007_040124.json",
+        "model_file": "maze_models/gai_baseline_model_20251007_040124.pkl"
+      },
+      "timestamp": "20251007_040124"
+    },
+    {
+      "stage": "enhanced_training",
+      "iterations": 3,
+      "episodes_per_iteration": 300,
+      "maze_size": null,
+      "hole_count": null,
+      "results": [
+        {
+          "iteration": 1,
+          "training_success": 0.16666666666666666,
+          "test_success": 0.05,
+          "learning_rate": 0.001,
+          "epsilon": 0.5484820084336939,
+          "training_config": {
+            "maze_size": null,
+            "hole_count": null,
+            "goal_pos": null,
+            "use_random_goal": true
+          },
+          "timestamp": "2025-10-07T04:01:25.927153"
+        },
+        {
+          "iteration": 2,
+          "training_success": 0.22666666666666666,
+          "test_success": 0.15,
+          "learning_rate": 0.0008,
+          "epsilon": 0.5484820084336939,
+          "training_config": {
+            "maze_size": null,
+            "hole_count": null,
+            "goal_pos": null,
+            "use_random_goal": true
+          },
+          "timestamp": "2025-10-07T04:01:27.360560"
+        },
+        {
+          "iteration": 3,
+          "training_success": 0.22333333333333333,
+          "test_success": 0.3,
+          "learning_rate": 0.0005120000000000001,
+          "epsilon": 0.5484820084336939,
+          "training_config": {
+            "maze_size": null,
+            "hole_count": null,
+            "goal_pos": null,
+            "use_random_goal": true
+          },
+          "timestamp": "2025-10-07T04:01:28.790339"
+        }
+      ],
+      "files": {
+        "training_file": "training_data/enhanced_training_20251007_040128.json",
+        "config_file": "configs/enhanced_training_config_20251007_040128.json",
+        "model_file": "maze_models/enhanced_training_model_20251007_040128.pkl",
+        "performance_file": "training_data/enhanced_training_performance_20251007_040128.json",
+        "iteration_file": "training_data/enhanced_training_iterations_20251007_040128.json"
+      },
+      "final_training_success": 0.22333333333333333,
+      "final_test_success": 0.3,
+      "timestamp": "20251007_040128"
+    }
+  ],
+  "saved_at": "20251007_040128"
+}

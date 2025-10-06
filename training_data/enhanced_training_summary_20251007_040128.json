@@ -1,0 +1,13 @@
+{
+  "total_iterations": 3,
+  "final_training_success": 0.22333333333333333,
+  "final_test_success": 0.3,
+  "training_time": "2025-10-07T04:01:28.830588",
+  "files": {
+    "training_file": "training_data/enhanced_training_20251007_040128.json",
+    "config_file": "configs/enhanced_training_config_20251007_040128.json",
+    "model_file": "maze_models/enhanced_training_model_20251007_040128.pkl",
+    "performance_file": "training_data/enhanced_training_performance_20251007_040128.json",
+    "iteration_file": "training_data/enhanced_training_iterations_20251007_040128.json"
+  }
+}

@@ -1,0 +1,8102 @@
+[
+  {
+    "episode": 0,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 1.0,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 1,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.98,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 2,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.9603999999999999,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 3,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.9411919999999999,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 4,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.9223681599999999,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 5,
+    "success": false,
+    "total_reward": -10.600000000000001,
+    "steps": 4,
+    "epsilon": 0.9039207967999999,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 6,
+    "success": false,
+    "total_reward": -11.66,
+    "steps": 12,
+    "epsilon": 0.8681255332467199,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 7,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.8507630225817855,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 8,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.8337477621301498,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 9,
+    "success": false,
+    "total_reward": -11.34,
+    "steps": 8,
+    "epsilon": 0.8170728068875468,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 10,
+    "success": true,
+    "total_reward": 11.933333333333334,
+    "steps": 5,
+    "epsilon": 0.8007313507497957,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 11,
+    "success": true,
+    "total_reward": 10.66,
+    "steps": 10,
+    "epsilon": 0.7847167237348,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 12,
+    "success": false,
+    "total_reward": -11.11,
+    "steps": 6,
+    "epsilon": 0.7690223892601038,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 13,
+    "success": false,
+    "total_reward": -11.0,
+    "steps": 2,
+    "epsilon": 0.7536419414749017,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 14,
+    "success": false,
+    "total_reward": -11.1,
+    "steps": 3,
+    "epsilon": 0.7385691026454037,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 15,
+    "success": true,
+    "total_reward": 11.933333333333334,
+    "steps": 5,
+    "epsilon": 0.7237977205924957,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 16,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.7093217661806457,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 17,
+    "success": false,
+    "total_reward": -11.39,
+    "steps": 6,
+    "epsilon": 0.6951353308570327,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 18,
+    "success": false,
+    "total_reward": -10.719999999999999,
+    "steps": 2,
+    "epsilon": 0.6812326242398921,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 19,
+    "success": true,
+    "total_reward": 12.713333333333333,
+    "steps": 2,
+    "epsilon": 0.6676079717550942,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 20,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.6542558123199923,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 21,
+    "success": false,
+    "total_reward": -10.700000000000001,
+    "steps": 5,
+    "epsilon": 0.6411706960735924,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 22,
+    "success": false,
+    "total_reward": -11.12,
+    "steps": 7,
+    "epsilon": 0.6283472821521205,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 23,
+    "success": true,
+    "total_reward": 11.51,
+    "steps": 7,
+    "epsilon": 0.6157803365090783,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 24,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.6034647297788966,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 25,
+    "success": true,
+    "total_reward": 12.516666666666666,
+    "steps": 3,
+    "epsilon": 0.5913954351833187,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 26,
+    "success": false,
+    "total_reward": -11.76,
+    "steps": 9,
+    "epsilon": 0.5795675264796524,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 27,
+    "success": false,
+    "total_reward": -11.440000000000001,
+    "steps": 6,
+    "epsilon": 0.5679761759500592,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 28,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.5566166524310581,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 29,
+    "success": false,
+    "total_reward": -11.0,
+    "steps": 2,
+    "epsilon": 0.5454843193824369,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 30,
+    "success": false,
+    "total_reward": -10.700000000000001,
+    "steps": 5,
+    "epsilon": 0.5345746329947881,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 31,
+    "success": true,
+    "total_reward": 12.466666666666667,
+    "steps": 3,
+    "epsilon": 0.5238831403348924,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 32,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.5134054775281945,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 33,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.5031373679776306,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 34,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.493074620618078,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 35,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.48321312820571644,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 36,
+    "success": false,
+    "total_reward": -10.4,
+    "steps": 2,
+    "epsilon": 0.4735488656416021,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 37,
+    "success": false,
+    "total_reward": -11.120000000000001,
+    "steps": 3,
+    "epsilon": 0.46407788832877006,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 38,
+    "success": true,
+    "total_reward": 11.983333333333334,
+    "steps": 5,
+    "epsilon": 0.4547963305621946,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 39,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.44570040395095073,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 40,
+    "success": false,
+    "total_reward": -10.719999999999999,
+    "steps": 2,
+    "epsilon": 0.4367863958719317,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 41,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.42805066795449304,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 42,
+    "success": true,
+    "total_reward": 11.113333333333333,
+    "steps": 8,
+    "epsilon": 0.41948965459540316,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 43,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.41109986150349515,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 44,
+    "success": false,
+    "total_reward": -10.719999999999999,
+    "steps": 2,
+    "epsilon": 0.40287786427342526,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 45,
+    "success": true,
+    "total_reward": 12.733333333333333,
+    "steps": 2,
+    "epsilon": 0.39482030698795667,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 46,
+    "success": false,
+    "total_reward": -11.02,
+    "steps": 2,
+    "epsilon": 0.38692390084819756,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 47,
+    "success": false,
+    "total_reward": -10.0,
+    "steps": 1,
+    "epsilon": 0.3791854228312336,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 48,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.37160171437460887,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 49,
+    "success": false,
+    "total_reward": -11.56,
+    "steps": 11,
+    "epsilon": 0.36416968008711675,
+    "maze_size": 3,
+    "holes_count": 3
+  },
+  {
+    "episode": 50,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.3568862864853744,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 51,
+    "success": false,
+    "total_reward": -10.7,
+    "steps": 2,
+    "epsilon": 0.3497485607556669,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 52,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.34275358954055357,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 53,
+    "success": false,
+    "total_reward": -10.89,
+    "steps": 4,
+    "epsilon": 0.3358985177497425,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 54,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.32918054739474767,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 55,
+    "success": false,
+    "total_reward": -10.7,
+    "steps": 2,
+    "epsilon": 0.32259693644685267,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 56,
+    "success": false,
+    "total_reward": -11.36,
+    "steps": 9,
+    "epsilon": 0.3161449977179156,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 57,
+    "success": false,
+    "total_reward": -10.719999999999999,
+    "steps": 2,
+    "epsilon": 0.3098220977635573,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 58,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.30362565580828615,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 59,
+    "success": false,
+    "total_reward": -10.0,
+    "steps": 1,
+    "epsilon": 0.2975531426921204,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 60,
+    "success": false,
+    "total_reward": -10.0,
+    "steps": 1,
+    "epsilon": 0.5416850759668536,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 61,
+    "success": false,
+    "total_reward": -11.41,
+    "steps": 10,
+    "epsilon": 0.536268225207185,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 62,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.5309055429551132,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 63,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.525596487525562,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 64,
+    "success": true,
+    "total_reward": 12.733333333333333,
+    "steps": 2,
+    "epsilon": 0.5203405226503064,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 65,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.5151371174238033,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 66,
+    "success": true,
+    "total_reward": 11.193333333333333,
+    "steps": 8,
+    "epsilon": 0.5099857462495653,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 67,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 4,
+    "epsilon": 0.5048858887870696,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 68,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.4998370298991989,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 69,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.49483865960020695,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 70,
+    "success": false,
+    "total_reward": -10.92,
+    "steps": 4,
+    "epsilon": 0.4898902730042049,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 71,
+    "success": false,
+    "total_reward": -10.7,
+    "steps": 2,
+    "epsilon": 0.48499137027416284,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 72,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.4801414565714212,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 73,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.475340042005707,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 74,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.4705866415856499,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 75,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 4,
+    "epsilon": 0.46588077516979337,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 76,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.46122196741809546,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 77,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.4566097477439145,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 78,
+    "success": false,
+    "total_reward": -10.799999999999999,
+    "steps": 3,
+    "epsilon": 0.45204365026647536,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 79,
+    "success": false,
+    "total_reward": -10.799999999999999,
+    "steps": 3,
+    "epsilon": 0.4475232137638106,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 80,
+    "success": false,
+    "total_reward": -10.0,
+    "steps": 1,
+    "epsilon": 0.4430479816261725,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 81,
+    "success": false,
+    "total_reward": -11.29,
+    "steps": 8,
+    "epsilon": 0.43861750180991077,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 82,
+    "success": false,
+    "total_reward": -11.04,
+    "steps": 6,
+    "epsilon": 0.43423132679181164,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 83,
+    "success": false,
+    "total_reward": -11.31,
+    "steps": 9,
+    "epsilon": 0.4298890135238935,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 84,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.4255901233886546,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 85,
+    "success": false,
+    "total_reward": -11.34,
+    "steps": 9,
+    "epsilon": 0.42133422215476807,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 86,
+    "success": false,
+    "total_reward": -10.0,
+    "steps": 1,
+    "epsilon": 0.41712087993322033,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 87,
+    "success": false,
+    "total_reward": -10.7,
+    "steps": 2,
+    "epsilon": 0.41294967113388814,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 88,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.40882017442254925,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 89,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.4047319726783238,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 90,
+    "success": false,
+    "total_reward": -10.7,
+    "steps": 2,
+    "epsilon": 0.40068465295154054,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 91,
+    "success": false,
+    "total_reward": -10.0,
+    "steps": 1,
+    "epsilon": 0.39667780642202516,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 92,
+    "success": true,
+    "total_reward": 12.446666666666665,
+    "steps": 3,
+    "epsilon": 0.39271102835780486,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 93,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.3887839180742268,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 94,
+    "success": false,
+    "total_reward": -10.719999999999999,
+    "steps": 2,
+    "epsilon": 0.38489607889348454,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 95,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.38104711810454966,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 96,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.37723664692350417,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 97,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.3734642804542691,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 98,
+    "success": true,
+    "total_reward": 9.376666666666665,
+    "steps": 15,
+    "epsilon": 0.36972963764972644,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 99,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.36603234127322914,
+    "maze_size": 3,
+    "holes_count": 4
+  },
+  {
+    "episode": 100,
+    "success": false,
+    "total_reward": -11.31,
+    "steps": 9,
+    "epsilon": 0.3623720178604969,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 101,
+    "success": false,
+    "total_reward": -11.2,
+    "steps": 1,
+    "epsilon": 0.3587482976818919,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 102,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.355160814705073,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 103,
+    "success": true,
+    "total_reward": 12.85625,
+    "steps": 2,
+    "epsilon": 0.35160920655802225,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 104,
+    "success": false,
+    "total_reward": -11.2,
+    "steps": 1,
+    "epsilon": 0.348093114492442,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 105,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.3446121833475176,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 106,
+    "success": false,
+    "total_reward": -11.42,
+    "steps": 3,
+    "epsilon": 0.3411660615140424,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 107,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.337754400898902,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 108,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.334376856889913,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 109,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.33103308832101386,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 110,
+    "success": false,
+    "total_reward": -10.520000000000001,
+    "steps": 3,
+    "epsilon": 0.3277227574378037,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 111,
+    "success": false,
+    "total_reward": -11.739999999999998,
+    "steps": 7,
+    "epsilon": 0.3244455298634257,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 112,
+    "success": false,
+    "total_reward": -10.7,
+    "steps": 3,
+    "epsilon": 0.3212010745647914,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 113,
+    "success": false,
+    "total_reward": -11.469999999999999,
+    "steps": 4,
+    "epsilon": 0.3179890638191435,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 114,
+    "success": false,
+    "total_reward": -11.569999999999999,
+    "steps": 5,
+    "epsilon": 0.31480917318095203,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 115,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.3116610814491425,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 116,
+    "success": false,
+    "total_reward": -10.4,
+    "steps": 2,
+    "epsilon": 0.30854447063465107,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 117,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.30545902592830454,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 118,
+    "success": false,
+    "total_reward": -11.5,
+    "steps": 1,
+    "epsilon": 0.30240443566902153,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 119,
+    "success": false,
+    "total_reward": -10.0,
+    "steps": 1,
+    "epsilon": 0.2993803913123313,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 120,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.296386587399208,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 121,
+    "success": false,
+    "total_reward": -10.77,
+    "steps": 3,
+    "epsilon": 0.2934227215252159,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 122,
+    "success": false,
+    "total_reward": -10.969999999999999,
+    "steps": 6,
+    "epsilon": 0.29048849430996376,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 123,
+    "success": false,
+    "total_reward": -11.25,
+    "steps": 2,
+    "epsilon": 0.2875836093668641,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 124,
+    "success": false,
+    "total_reward": -11.5,
+    "steps": 1,
+    "epsilon": 0.28470777327319546,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 125,
+    "success": false,
+    "total_reward": -11.5,
+    "steps": 4,
+    "epsilon": 0.2818606955404635,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 126,
+    "success": false,
+    "total_reward": -10.77,
+    "steps": 3,
+    "epsilon": 0.27904208858505886,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 127,
+    "success": false,
+    "total_reward": -11.31,
+    "steps": 10,
+    "epsilon": 0.2762516676992083,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 128,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.2734891510222162,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 129,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.27075425951199406,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 130,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.2680467169168741,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 131,
+    "success": true,
+    "total_reward": 12.80625,
+    "steps": 2,
+    "epsilon": 0.26536624974770534,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 132,
+    "success": false,
+    "total_reward": -11.24,
+    "steps": 8,
+    "epsilon": 0.2627125872502283,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 133,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.260085461377726,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 134,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.2574846067639488,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 135,
+    "success": false,
+    "total_reward": -11.37,
+    "steps": 3,
+    "epsilon": 0.2549097606963093,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 136,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.2523606630893462,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 137,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.24983705645845272,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 138,
+    "success": false,
+    "total_reward": -10.77,
+    "steps": 3,
+    "epsilon": 0.24733868589386818,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 139,
+    "success": false,
+    "total_reward": -10.0,
+    "steps": 1,
+    "epsilon": 0.24486529903492948,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 140,
+    "success": false,
+    "total_reward": -11.319999999999999,
+    "steps": 2,
+    "epsilon": 0.2424166460445802,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 141,
+    "success": false,
+    "total_reward": -11.2,
+    "steps": 1,
+    "epsilon": 0.2399924795841344,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 142,
+    "success": false,
+    "total_reward": -11.42,
+    "steps": 3,
+    "epsilon": 0.23759255478829305,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 143,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.2352166292404101,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 144,
+    "success": false,
+    "total_reward": -12.01,
+    "steps": 9,
+    "epsilon": 0.23286446294800603,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 145,
+    "success": false,
+    "total_reward": -12.149999999999999,
+    "steps": 11,
+    "epsilon": 0.23053581831852593,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 146,
+    "success": false,
+    "total_reward": -12.03,
+    "steps": 11,
+    "epsilon": 0.22823046013534068,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 147,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.22594815553398728,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 148,
+    "success": false,
+    "total_reward": -10.719999999999999,
+    "steps": 2,
+    "epsilon": 0.22368867397864742,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 149,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.22145178723886091,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 150,
+    "success": false,
+    "total_reward": -11.190000000000001,
+    "steps": 4,
+    "epsilon": 0.2192372693664723,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 151,
+    "success": false,
+    "total_reward": -12.72,
+    "steps": 22,
+    "epsilon": 0.21704489667280757,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 152,
+    "success": false,
+    "total_reward": -13.06,
+    "steps": 24,
+    "epsilon": 0.2148744477060795,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 153,
+    "success": false,
+    "total_reward": -11.56,
+    "steps": 7,
+    "epsilon": 0.2127257032290187,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 154,
+    "success": false,
+    "total_reward": -13.330000000000002,
+    "steps": 27,
+    "epsilon": 0.21059844619672852,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 155,
+    "success": false,
+    "total_reward": -13.520000000000001,
+    "steps": 29,
+    "epsilon": 0.20849246173476124,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 156,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.20640753711741364,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 157,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.20434346174623946,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 158,
+    "success": false,
+    "total_reward": -11.680000000000001,
+    "steps": 17,
+    "epsilon": 0.2023000271287771,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 159,
+    "success": false,
+    "total_reward": -11.39,
+    "steps": 11,
+    "epsilon": 0.20027702685748933,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 160,
+    "success": false,
+    "total_reward": -11.17,
+    "steps": 4,
+    "epsilon": 0.1982742565889144,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 161,
+    "success": false,
+    "total_reward": -10.75,
+    "steps": 3,
+    "epsilon": 0.19629151402302528,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 162,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.19432859888279502,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 163,
+    "success": false,
+    "total_reward": -11.700000000000001,
+    "steps": 10,
+    "epsilon": 0.19238531289396707,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 164,
+    "success": false,
+    "total_reward": -11.0,
+    "steps": 2,
+    "epsilon": 0.1904614597650274,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 165,
+    "success": true,
+    "total_reward": 12.6125,
+    "steps": 3,
+    "epsilon": 0.1885568451673771,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 166,
+    "success": false,
+    "total_reward": -11.610000000000001,
+    "steps": 9,
+    "epsilon": 0.18667127671570333,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 167,
+    "success": false,
+    "total_reward": -12.520000000000001,
+    "steps": 18,
+    "epsilon": 0.18480456394854633,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 168,
+    "success": false,
+    "total_reward": -3.8600000000000008,
+    "steps": 32,
+    "epsilon": 0.18295651830906084,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 169,
+    "success": false,
+    "total_reward": -10.92,
+    "steps": 4,
+    "epsilon": 0.18112695312597024,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 170,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.17931568359471053,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 171,
+    "success": false,
+    "total_reward": -11.370000000000001,
+    "steps": 6,
+    "epsilon": 0.17752252675876343,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 172,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.1757473014911758,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 173,
+    "success": true,
+    "total_reward": 10.92875,
+    "steps": 12,
+    "epsilon": 0.17398982847626404,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 174,
+    "success": false,
+    "total_reward": -11.02,
+    "steps": 2,
+    "epsilon": 0.17224993019150137,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 175,
+    "success": false,
+    "total_reward": -11.0,
+    "steps": 2,
+    "epsilon": 0.17052743088958638,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 176,
+    "success": false,
+    "total_reward": -11.860000000000001,
+    "steps": 12,
+    "epsilon": 0.1688221565806905,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 177,
+    "success": false,
+    "total_reward": -10.350000000000001,
+    "steps": 2,
+    "epsilon": 0.16713393501488358,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 178,
+    "success": false,
+    "total_reward": -11.82,
+    "steps": 11,
+    "epsilon": 0.16546259566473476,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 179,
+    "success": false,
+    "total_reward": -11.950000000000001,
+    "steps": 12,
+    "epsilon": 0.16380796970808742,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 180,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.6960300227856151,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 181,
+    "success": true,
+    "total_reward": 12.85625,
+    "steps": 2,
+    "epsilon": 0.6946379627400439,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 182,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.6932486868145638,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 183,
+    "success": false,
+    "total_reward": -11.42,
+    "steps": 7,
+    "epsilon": 0.6918621894409346,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 184,
+    "success": false,
+    "total_reward": -10.799999999999999,
+    "steps": 3,
+    "epsilon": 0.6904784650620528,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 185,
+    "success": false,
+    "total_reward": -11.36,
+    "steps": 10,
+    "epsilon": 0.6890975081319287,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 186,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.6877193131156648,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 187,
+    "success": false,
+    "total_reward": -11.14,
+    "steps": 11,
+    "epsilon": 0.6863438744894335,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 188,
+    "success": true,
+    "total_reward": 12.305,
+    "steps": 5,
+    "epsilon": 0.6849711867404545,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 189,
+    "success": false,
+    "total_reward": -11.440000000000001,
+    "steps": 6,
+    "epsilon": 0.6836012443669738,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 190,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.6822340418782398,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 191,
+    "success": false,
+    "total_reward": -11.600000000000001,
+    "steps": 15,
+    "epsilon": 0.6808695737944833,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 192,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.6795078346468943,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 193,
+    "success": false,
+    "total_reward": -3.860000000000001,
+    "steps": 32,
+    "epsilon": 0.6781488189776006,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 194,
+    "success": false,
+    "total_reward": -12.030000000000001,
+    "steps": 14,
+    "epsilon": 0.6767925213396453,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 195,
+    "success": false,
+    "total_reward": -11.07,
+    "steps": 3,
+    "epsilon": 0.675438936296966,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 196,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.6740880584243721,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 197,
+    "success": false,
+    "total_reward": -11.15,
+    "steps": 4,
+    "epsilon": 0.6727398823075234,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 198,
+    "success": false,
+    "total_reward": -11.17,
+    "steps": 4,
+    "epsilon": 0.6713944025429083,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 199,
+    "success": false,
+    "total_reward": -11.09,
+    "steps": 6,
+    "epsilon": 0.6700516137378224,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 200,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.6687115105103468,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 201,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.6673740874893261,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 202,
+    "success": false,
+    "total_reward": -11.56,
+    "steps": 8,
+    "epsilon": 0.6660393393143474,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 203,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.6647072606357187,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 204,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.6633778461144474,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 205,
+    "success": false,
+    "total_reward": -11.94,
+    "steps": 5,
+    "epsilon": 0.6620510904222185,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 206,
+    "success": false,
+    "total_reward": -11.2,
+    "steps": 1,
+    "epsilon": 0.660726988241374,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 207,
+    "success": false,
+    "total_reward": -11.07,
+    "steps": 3,
+    "epsilon": 0.6594055342648912,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 208,
+    "success": false,
+    "total_reward": -11.2,
+    "steps": 1,
+    "epsilon": 0.6580867231963614,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 209,
+    "success": false,
+    "total_reward": -11.84,
+    "steps": 8,
+    "epsilon": 0.6567705497499688,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 210,
+    "success": false,
+    "total_reward": -12.0,
+    "steps": 6,
+    "epsilon": 0.6554570086504687,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 211,
+    "success": false,
+    "total_reward": -11.83,
+    "steps": 11,
+    "epsilon": 0.6541460946331679,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 212,
+    "success": false,
+    "total_reward": -12.33,
+    "steps": 16,
+    "epsilon": 0.6528378024439015,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 213,
+    "success": true,
+    "total_reward": 12.51875,
+    "steps": 4,
+    "epsilon": 0.6515321268390137,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 214,
+    "success": false,
+    "total_reward": -11.22,
+    "steps": 5,
+    "epsilon": 0.6502290625853357,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 215,
+    "success": false,
+    "total_reward": -11.25,
+    "steps": 2,
+    "epsilon": 0.6489286044601651,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 216,
+    "success": false,
+    "total_reward": -10.77,
+    "steps": 3,
+    "epsilon": 0.6476307472512448,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 217,
+    "success": false,
+    "total_reward": -10.77,
+    "steps": 3,
+    "epsilon": 0.6463354857567422,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 218,
+    "success": false,
+    "total_reward": -12.88,
+    "steps": 22,
+    "epsilon": 0.6450428147852287,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 219,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.6437527291556583,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 220,
+    "success": true,
+    "total_reward": 12.85625,
+    "steps": 2,
+    "epsilon": 0.6424652236973469,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 221,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.6411802932499522,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 222,
+    "success": false,
+    "total_reward": -10.92,
+    "steps": 8,
+    "epsilon": 0.6398979326634524,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 223,
+    "success": false,
+    "total_reward": -10.719999999999999,
+    "steps": 2,
+    "epsilon": 0.6386181367981255,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 224,
+    "success": false,
+    "total_reward": -10.84,
+    "steps": 3,
+    "epsilon": 0.6373409005245293,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 225,
+    "success": false,
+    "total_reward": -11.27,
+    "steps": 5,
+    "epsilon": 0.6360662187234801,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 226,
+    "success": false,
+    "total_reward": -11.82,
+    "steps": 4,
+    "epsilon": 0.6347940862860332,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 227,
+    "success": false,
+    "total_reward": -11.370000000000001,
+    "steps": 6,
+    "epsilon": 0.6335244981134611,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 228,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.6322574491172342,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 229,
+    "success": false,
+    "total_reward": -11.299999999999999,
+    "steps": 2,
+    "epsilon": 0.6309929342189998,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 230,
+    "success": false,
+    "total_reward": -11.200000000000001,
+    "steps": 4,
+    "epsilon": 0.6297309483505618,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 231,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.6284714864538606,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 232,
+    "success": false,
+    "total_reward": -10.77,
+    "steps": 3,
+    "epsilon": 0.627214543480953,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 233,
+    "success": false,
+    "total_reward": -10.99,
+    "steps": 5,
+    "epsilon": 0.6259601143939909,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 234,
+    "success": false,
+    "total_reward": -11.76,
+    "steps": 10,
+    "epsilon": 0.6247081941652031,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 235,
+    "success": true,
+    "total_reward": 12.16125,
+    "steps": 6,
+    "epsilon": 0.6234587777768725,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 236,
+    "success": false,
+    "total_reward": -10.47,
+    "steps": 3,
+    "epsilon": 0.6222118602213188,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 237,
+    "success": false,
+    "total_reward": -12.280000000000001,
+    "steps": 15,
+    "epsilon": 0.6209674365008762,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 238,
+    "success": false,
+    "total_reward": -11.7,
+    "steps": 14,
+    "epsilon": 0.6197255016278744,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 239,
+    "success": false,
+    "total_reward": -10.719999999999999,
+    "steps": 2,
+    "epsilon": 0.6184860506246187,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 240,
+    "success": false,
+    "total_reward": -11.22,
+    "steps": 5,
+    "epsilon": 0.6172490785233694,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 241,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.6160145803663226,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 242,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 4,
+    "epsilon": 0.6147825512055901,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 243,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.6135529861031789,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 244,
+    "success": false,
+    "total_reward": -11.74,
+    "steps": 10,
+    "epsilon": 0.6123258801309726,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 245,
+    "success": false,
+    "total_reward": -11.22,
+    "steps": 5,
+    "epsilon": 0.6111012283707106,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 246,
+    "success": false,
+    "total_reward": -10.7,
+    "steps": 2,
+    "epsilon": 0.6098790259139691,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 247,
+    "success": false,
+    "total_reward": -11.07,
+    "steps": 3,
+    "epsilon": 0.6086592678621412,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 248,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.6074419493264169,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 249,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.6062270654277641,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 250,
+    "success": false,
+    "total_reward": -10.7,
+    "steps": 2,
+    "epsilon": 0.6050146112969085,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 251,
+    "success": false,
+    "total_reward": -12.18,
+    "steps": 8,
+    "epsilon": 0.6038045820743148,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 252,
+    "success": false,
+    "total_reward": -11.15,
+    "steps": 4,
+    "epsilon": 0.6025969729101661,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 253,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.6013917789643458,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 254,
+    "success": false,
+    "total_reward": -12.45,
+    "steps": 5,
+    "epsilon": 0.6001889954064171,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 255,
+    "success": false,
+    "total_reward": -12.39,
+    "steps": 4,
+    "epsilon": 0.5989886174156043,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 256,
+    "success": false,
+    "total_reward": -10.719999999999999,
+    "steps": 2,
+    "epsilon": 0.5977906401807731,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 257,
+    "success": false,
+    "total_reward": -11.77,
+    "steps": 4,
+    "epsilon": 0.5965950589004115,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 258,
+    "success": false,
+    "total_reward": -11.1,
+    "steps": 4,
+    "epsilon": 0.5954018687826107,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 259,
+    "success": false,
+    "total_reward": -13.129999999999999,
+    "steps": 29,
+    "epsilon": 0.5942110650450455,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 260,
+    "success": true,
+    "total_reward": 12.67,
+    "steps": 4,
+    "epsilon": 0.5930226429149554,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 261,
+    "success": false,
+    "total_reward": -12.66,
+    "steps": 8,
+    "epsilon": 0.5918365976291254,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 262,
+    "success": false,
+    "total_reward": -11.65,
+    "steps": 3,
+    "epsilon": 0.5906529244338672,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 263,
+    "success": false,
+    "total_reward": -11.5,
+    "steps": 1,
+    "epsilon": 0.5894716185849994,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 264,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.5882926753478295,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 265,
+    "success": false,
+    "total_reward": -10.99,
+    "steps": 5,
+    "epsilon": 0.5871160899971338,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 266,
+    "success": true,
+    "total_reward": 12.33,
+    "steps": 6,
+    "epsilon": 0.5859418578171396,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 267,
+    "success": false,
+    "total_reward": -11.0,
+    "steps": 3,
+    "epsilon": 0.5847699741015053,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 268,
+    "success": false,
+    "total_reward": -11.97,
+    "steps": 3,
+    "epsilon": 0.5836004341533022,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 269,
+    "success": false,
+    "total_reward": -11.77,
+    "steps": 4,
+    "epsilon": 0.5824332332849956,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 270,
+    "success": false,
+    "total_reward": -12.1,
+    "steps": 1,
+    "epsilon": 0.5812683668184256,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 271,
+    "success": false,
+    "total_reward": -11.3,
+    "steps": 6,
+    "epsilon": 0.5801058300847888,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 272,
+    "success": false,
+    "total_reward": -11.92,
+    "steps": 2,
+    "epsilon": 0.5789456184246192,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 273,
+    "success": false,
+    "total_reward": -10.950000000000001,
+    "steps": 2,
+    "epsilon": 0.5777877271877699,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 274,
+    "success": false,
+    "total_reward": -12.02,
+    "steps": 8,
+    "epsilon": 0.5766321517333944,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 275,
+    "success": false,
+    "total_reward": -12.69,
+    "steps": 8,
+    "epsilon": 0.5754788874299277,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 276,
+    "success": false,
+    "total_reward": -12.44,
+    "steps": 11,
+    "epsilon": 0.5743279296550678,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 277,
+    "success": false,
+    "total_reward": -12.290000000000001,
+    "steps": 6,
+    "epsilon": 0.5731792737957577,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 278,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.5720329152481661,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 279,
+    "success": false,
+    "total_reward": -11.77,
+    "steps": 4,
+    "epsilon": 0.5708888494176698,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 280,
+    "success": false,
+    "total_reward": -12.27,
+    "steps": 3,
+    "epsilon": 0.5697470717188344,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 281,
+    "success": true,
+    "total_reward": 11.59,
+    "steps": 11,
+    "epsilon": 0.5686075775753967,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 282,
+    "success": false,
+    "total_reward": -11.120000000000001,
+    "steps": 3,
+    "epsilon": 0.5674703624202461,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 283,
+    "success": false,
+    "total_reward": -11.5,
+    "steps": 1,
+    "epsilon": 0.5663354216954055,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 284,
+    "success": false,
+    "total_reward": -11.1,
+    "steps": 7,
+    "epsilon": 0.5652027508520147,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 285,
+    "success": false,
+    "total_reward": -10.7,
+    "steps": 3,
+    "epsilon": 0.5640723453503106,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 286,
+    "success": false,
+    "total_reward": -12.76,
+    "steps": 16,
+    "epsilon": 0.56294420065961,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 287,
+    "success": false,
+    "total_reward": -11.2,
+    "steps": 1,
+    "epsilon": 0.5618183122582908,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 288,
+    "success": false,
+    "total_reward": -11.91,
+    "steps": 5,
+    "epsilon": 0.5606946756337743,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 289,
+    "success": false,
+    "total_reward": -12.23,
+    "steps": 8,
+    "epsilon": 0.5595732862825067,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 290,
+    "success": false,
+    "total_reward": -11.7,
+    "steps": 3,
+    "epsilon": 0.5584541397099416,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 291,
+    "success": false,
+    "total_reward": -11.37,
+    "steps": 3,
+    "epsilon": 0.5573372314305217,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 292,
+    "success": false,
+    "total_reward": -11.98,
+    "steps": 5,
+    "epsilon": 0.5562225569676608,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 293,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.5551101118537255,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 294,
+    "success": false,
+    "total_reward": -11.63,
+    "steps": 9,
+    "epsilon": 0.553999891630018,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 295,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.5528918918467579,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 296,
+    "success": true,
+    "total_reward": 11.8,
+    "steps": 10,
+    "epsilon": 0.5517861080630644,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 297,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.5506825358469383,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 298,
+    "success": true,
+    "total_reward": 12.35,
+    "steps": 6,
+    "epsilon": 0.5495811707752444,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 299,
+    "success": false,
+    "total_reward": -11.5,
+    "steps": 1,
+    "epsilon": 0.5484820084336939,
+    "maze_size": 5,
+    "holes_count": 5
+  },
+  {
+    "episode": 0,
+    "success": false,
+    "total_reward": -11.02,
+    "steps": 2,
+    "epsilon": 0.98,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 1,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.9603999999999999,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 2,
+    "success": false,
+    "total_reward": -10.0,
+    "steps": 1,
+    "epsilon": 0.9411919999999999,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 3,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.9223681599999999,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 4,
+    "success": false,
+    "total_reward": -11.2,
+    "steps": 1,
+    "epsilon": 0.9039207967999998,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 5,
+    "success": false,
+    "total_reward": -11.2,
+    "steps": 1,
+    "epsilon": 0.8858423808639999,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 6,
+    "success": false,
+    "total_reward": -11.2,
+    "steps": 1,
+    "epsilon": 0.8681255332467199,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 7,
+    "success": false,
+    "total_reward": -11.11,
+    "steps": 7,
+    "epsilon": 0.8507630225817855,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 8,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.8337477621301498,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 9,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.8170728068875468,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 10,
+    "success": false,
+    "total_reward": -11.2,
+    "steps": 1,
+    "epsilon": 0.8007313507497957,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 11,
+    "success": true,
+    "total_reward": 12.783333333333331,
+    "steps": 2,
+    "epsilon": 0.7847167237348,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 12,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.7690223892601038,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 13,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.7536419414749017,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 14,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.7385691026454037,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 15,
+    "success": false,
+    "total_reward": -11.02,
+    "steps": 2,
+    "epsilon": 0.7237977205924957,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 16,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.7093217661806457,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 17,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.6951353308570327,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 18,
+    "success": false,
+    "total_reward": -11.02,
+    "steps": 2,
+    "epsilon": 0.6812326242398921,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 19,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.6676079717550942,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 20,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.6542558123199923,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 21,
+    "success": false,
+    "total_reward": -10.350000000000001,
+    "steps": 2,
+    "epsilon": 0.6411706960735924,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 22,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.6283472821521205,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 23,
+    "success": false,
+    "total_reward": -10.719999999999999,
+    "steps": 2,
+    "epsilon": 0.6157803365090783,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 24,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.6034647297788966,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 25,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.5913954351833187,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 26,
+    "success": false,
+    "total_reward": -11.2,
+    "steps": 1,
+    "epsilon": 0.5795675264796524,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 27,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.5679761759500592,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 28,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.5566166524310581,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 29,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.5454843193824369,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 30,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.5345746329947881,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 31,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.5238831403348924,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 32,
+    "success": false,
+    "total_reward": -11.2,
+    "steps": 1,
+    "epsilon": 0.5134054775281945,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 33,
+    "success": false,
+    "total_reward": -10.65,
+    "steps": 2,
+    "epsilon": 0.5031373679776306,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 34,
+    "success": false,
+    "total_reward": -11.2,
+    "steps": 1,
+    "epsilon": 0.493074620618078,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 35,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.48321312820571644,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 36,
+    "success": false,
+    "total_reward": -10.600000000000001,
+    "steps": 4,
+    "epsilon": 0.4735488656416021,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 37,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.46407788832877006,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 38,
+    "success": false,
+    "total_reward": -11.02,
+    "steps": 2,
+    "epsilon": 0.4547963305621946,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 39,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.44570040395095073,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 40,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.4367863958719317,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 41,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.42805066795449304,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 42,
+    "success": false,
+    "total_reward": -11.940000000000001,
+    "steps": 12,
+    "epsilon": 0.41948965459540316,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 43,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.41109986150349515,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 44,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.40287786427342526,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 45,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.39482030698795667,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 46,
+    "success": true,
+    "total_reward": 12.25,
+    "steps": 4,
+    "epsilon": 0.38692390084819756,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 47,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.3791854228312336,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 48,
+    "success": false,
+    "total_reward": -11.2,
+    "steps": 1,
+    "epsilon": 0.37160171437460887,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 49,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.36416968008711675,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 50,
+    "success": false,
+    "total_reward": -11.91,
+    "steps": 12,
+    "epsilon": 0.3568862864853744,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 51,
+    "success": false,
+    "total_reward": -2.5600000000000005,
+    "steps": 18,
+    "epsilon": 0.3497485607556669,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 52,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.34275358954055357,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 53,
+    "success": false,
+    "total_reward": -10.620000000000001,
+    "steps": 5,
+    "epsilon": 0.3358985177497425,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 54,
+    "success": true,
+    "total_reward": 12.516666666666666,
+    "steps": 3,
+    "epsilon": 0.32918054739474767,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 55,
+    "success": false,
+    "total_reward": -10.350000000000001,
+    "steps": 2,
+    "epsilon": 0.32259693644685267,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 56,
+    "success": false,
+    "total_reward": -10.450000000000001,
+    "steps": 3,
+    "epsilon": 0.3161449977179156,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 57,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.3098220977635573,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 58,
+    "success": true,
+    "total_reward": 10.286666666666665,
+    "steps": 12,
+    "epsilon": 0.30362565580828615,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 59,
+    "success": false,
+    "total_reward": -10.67,
+    "steps": 6,
+    "epsilon": 0.2975531426921204,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 60,
+    "success": true,
+    "total_reward": 12.3,
+    "steps": 4,
+    "epsilon": 0.5416850759668536,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 61,
+    "success": false,
+    "total_reward": -10.350000000000001,
+    "steps": 2,
+    "epsilon": 0.536268225207185,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 62,
+    "success": true,
+    "total_reward": 12.713333333333333,
+    "steps": 2,
+    "epsilon": 0.5309055429551132,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 63,
+    "success": false,
+    "total_reward": -10.350000000000001,
+    "steps": 2,
+    "epsilon": 0.525596487525562,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 64,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.5203405226503064,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 65,
+    "success": false,
+    "total_reward": -10.450000000000001,
+    "steps": 3,
+    "epsilon": 0.5151371174238033,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 66,
+    "success": false,
+    "total_reward": -10.57,
+    "steps": 4,
+    "epsilon": 0.5099857462495653,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 67,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.5048858887870696,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 68,
+    "success": true,
+    "total_reward": 11.696666666666665,
+    "steps": 6,
+    "epsilon": 0.4998370298991989,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 69,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.49483865960020695,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 70,
+    "success": false,
+    "total_reward": -10.59,
+    "steps": 4,
+    "epsilon": 0.4898902730042049,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 71,
+    "success": false,
+    "total_reward": -11.26,
+    "steps": 4,
+    "epsilon": 0.48499137027416284,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 72,
+    "success": true,
+    "total_reward": 11.53,
+    "steps": 7,
+    "epsilon": 0.4801414565714212,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 73,
+    "success": false,
+    "total_reward": -11.15,
+    "steps": 4,
+    "epsilon": 0.475340042005707,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 74,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.4705866415856499,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 75,
+    "success": false,
+    "total_reward": -11.56,
+    "steps": 7,
+    "epsilon": 0.46588077516979337,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 76,
+    "success": false,
+    "total_reward": -12.34,
+    "steps": 16,
+    "epsilon": 0.46122196741809546,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 77,
+    "success": false,
+    "total_reward": -11.68,
+    "steps": 9,
+    "epsilon": 0.4566097477439145,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 78,
+    "success": false,
+    "total_reward": -10.47,
+    "steps": 3,
+    "epsilon": 0.45204365026647536,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 79,
+    "success": false,
+    "total_reward": -11.81,
+    "steps": 10,
+    "epsilon": 0.4475232137638106,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 80,
+    "success": false,
+    "total_reward": -11.02,
+    "steps": 2,
+    "epsilon": 0.4430479816261725,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 81,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.43861750180991077,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 82,
+    "success": false,
+    "total_reward": -11.02,
+    "steps": 2,
+    "epsilon": 0.43423132679181164,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 83,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.4298890135238935,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 84,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.4255901233886546,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 85,
+    "success": false,
+    "total_reward": -11.46,
+    "steps": 14,
+    "epsilon": 0.42133422215476807,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 86,
+    "success": true,
+    "total_reward": 12.28,
+    "steps": 4,
+    "epsilon": 0.41712087993322033,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 87,
+    "success": true,
+    "total_reward": 9.18,
+    "steps": 16,
+    "epsilon": 0.41294967113388814,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 88,
+    "success": false,
+    "total_reward": -11.34,
+    "steps": 5,
+    "epsilon": 0.40882017442254925,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 89,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.4047319726783238,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 90,
+    "success": false,
+    "total_reward": -11.15,
+    "steps": 4,
+    "epsilon": 0.40068465295154054,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 91,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.39667780642202516,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 92,
+    "success": true,
+    "total_reward": 12.733333333333333,
+    "steps": 2,
+    "epsilon": 0.39271102835780486,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 93,
+    "success": false,
+    "total_reward": -11.02,
+    "steps": 2,
+    "epsilon": 0.3887839180742268,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 94,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.38489607889348454,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 95,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.38104711810454966,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 96,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.37723664692350417,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 97,
+    "success": true,
+    "total_reward": 11.58,
+    "steps": 7,
+    "epsilon": 0.3734642804542691,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 98,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.36972963764972644,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 99,
+    "success": false,
+    "total_reward": -10.67,
+    "steps": 5,
+    "epsilon": 0.36603234127322914,
+    "maze_size": 3,
+    "holes_count": 1
+  },
+  {
+    "episode": 100,
+    "success": false,
+    "total_reward": -10.719999999999999,
+    "steps": 2,
+    "epsilon": 0.3623720178604969,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 101,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.3587482976818919,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 102,
+    "success": false,
+    "total_reward": -10.7,
+    "steps": 3,
+    "epsilon": 0.355160814705073,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 103,
+    "success": false,
+    "total_reward": -11.83,
+    "steps": 15,
+    "epsilon": 0.35160920655802225,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 104,
+    "success": true,
+    "total_reward": 12.14125,
+    "steps": 6,
+    "epsilon": 0.348093114492442,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 105,
+    "success": true,
+    "total_reward": 12.49875,
+    "steps": 4,
+    "epsilon": 0.3446121833475176,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 106,
+    "success": false,
+    "total_reward": -10.0,
+    "steps": 1,
+    "epsilon": 0.3411660615140424,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 107,
+    "success": false,
+    "total_reward": -12.620000000000001,
+    "steps": 20,
+    "epsilon": 0.337754400898902,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 108,
+    "success": false,
+    "total_reward": -10.75,
+    "steps": 3,
+    "epsilon": 0.334376856889913,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 109,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.33103308832101386,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 110,
+    "success": false,
+    "total_reward": -10.99,
+    "steps": 6,
+    "epsilon": 0.3277227574378037,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 111,
+    "success": false,
+    "total_reward": -11.8,
+    "steps": 15,
+    "epsilon": 0.3244455298634257,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 112,
+    "success": false,
+    "total_reward": -11.8,
+    "steps": 11,
+    "epsilon": 0.3212010745647914,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 113,
+    "success": false,
+    "total_reward": -10.719999999999999,
+    "steps": 2,
+    "epsilon": 0.3179890638191435,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 114,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.31480917318095203,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 115,
+    "success": true,
+    "total_reward": 12.14125,
+    "steps": 6,
+    "epsilon": 0.3116610814491425,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 116,
+    "success": false,
+    "total_reward": -11.51,
+    "steps": 7,
+    "epsilon": 0.30854447063465107,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 117,
+    "success": false,
+    "total_reward": -10.82,
+    "steps": 3,
+    "epsilon": 0.30545902592830454,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 118,
+    "success": false,
+    "total_reward": -10.719999999999999,
+    "steps": 2,
+    "epsilon": 0.30240443566902153,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 119,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.2993803913123313,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 120,
+    "success": false,
+    "total_reward": -11.34,
+    "steps": 6,
+    "epsilon": 0.296386587399208,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 121,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.2934227215252159,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 122,
+    "success": false,
+    "total_reward": -10.450000000000001,
+    "steps": 3,
+    "epsilon": 0.29048849430996376,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 123,
+    "success": false,
+    "total_reward": -10.92,
+    "steps": 5,
+    "epsilon": 0.2875836093668641,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 124,
+    "success": false,
+    "total_reward": -10.89,
+    "steps": 4,
+    "epsilon": 0.28470777327319546,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 125,
+    "success": false,
+    "total_reward": -11.49,
+    "steps": 7,
+    "epsilon": 0.2818606955404635,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 126,
+    "success": false,
+    "total_reward": -11.530000000000001,
+    "steps": 8,
+    "epsilon": 0.27904208858505886,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 127,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.2762516676992083,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 128,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.2734891510222162,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 129,
+    "success": true,
+    "total_reward": 12.49875,
+    "steps": 4,
+    "epsilon": 0.27075425951199406,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 130,
+    "success": false,
+    "total_reward": -10.87,
+    "steps": 5,
+    "epsilon": 0.2680467169168741,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 131,
+    "success": false,
+    "total_reward": -11.48,
+    "steps": 12,
+    "epsilon": 0.26536624974770534,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 132,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.2627125872502283,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 133,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.260085461377726,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 134,
+    "success": false,
+    "total_reward": -11.87,
+    "steps": 15,
+    "epsilon": 0.2574846067639488,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 135,
+    "success": false,
+    "total_reward": -12.08,
+    "steps": 14,
+    "epsilon": 0.2549097606963093,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 136,
+    "success": false,
+    "total_reward": -10.950000000000001,
+    "steps": 2,
+    "epsilon": 0.2523606630893462,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 137,
+    "success": false,
+    "total_reward": -11.22,
+    "steps": 4,
+    "epsilon": 0.24983705645845272,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 138,
+    "success": true,
+    "total_reward": 12.6625,
+    "steps": 3,
+    "epsilon": 0.24733868589386818,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 139,
+    "success": false,
+    "total_reward": -11.17,
+    "steps": 7,
+    "epsilon": 0.24486529903492948,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 140,
+    "success": false,
+    "total_reward": -11.06,
+    "steps": 6,
+    "epsilon": 0.2424166460445802,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 141,
+    "success": true,
+    "total_reward": 12.0175,
+    "steps": 7,
+    "epsilon": 0.2399924795841344,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 142,
+    "success": false,
+    "total_reward": -10.77,
+    "steps": 3,
+    "epsilon": 0.23759255478829305,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 143,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.2352166292404101,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 144,
+    "success": false,
+    "total_reward": -11.41,
+    "steps": 7,
+    "epsilon": 0.23286446294800603,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 145,
+    "success": false,
+    "total_reward": -10.82,
+    "steps": 3,
+    "epsilon": 0.23053581831852593,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 146,
+    "success": false,
+    "total_reward": -10.799999999999999,
+    "steps": 4,
+    "epsilon": 0.22823046013534068,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 147,
+    "success": true,
+    "total_reward": 12.355,
+    "steps": 5,
+    "epsilon": 0.22594815553398728,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 148,
+    "success": false,
+    "total_reward": -10.99,
+    "steps": 5,
+    "epsilon": 0.22368867397864742,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 149,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.22145178723886091,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 150,
+    "success": false,
+    "total_reward": -10.64,
+    "steps": 5,
+    "epsilon": 0.2192372693664723,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 151,
+    "success": true,
+    "total_reward": 12.85625,
+    "steps": 2,
+    "epsilon": 0.21704489667280757,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 152,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.2148744477060795,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 153,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.2127257032290187,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 154,
+    "success": false,
+    "total_reward": -11.299999999999999,
+    "steps": 8,
+    "epsilon": 0.21059844619672852,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 155,
+    "success": false,
+    "total_reward": -11.11,
+    "steps": 6,
+    "epsilon": 0.20849246173476124,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 156,
+    "success": true,
+    "total_reward": 12.305,
+    "steps": 5,
+    "epsilon": 0.20640753711741364,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 157,
+    "success": false,
+    "total_reward": -10.65,
+    "steps": 2,
+    "epsilon": 0.20434346174623946,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 158,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 5,
+    "epsilon": 0.2023000271287771,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 159,
+    "success": false,
+    "total_reward": -12.08,
+    "steps": 17,
+    "epsilon": 0.20027702685748933,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 160,
+    "success": false,
+    "total_reward": -10.77,
+    "steps": 3,
+    "epsilon": 0.1982742565889144,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 161,
+    "success": false,
+    "total_reward": -11.010000000000002,
+    "steps": 9,
+    "epsilon": 0.19629151402302528,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 162,
+    "success": false,
+    "total_reward": -10.65,
+    "steps": 6,
+    "epsilon": 0.19432859888279502,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 163,
+    "success": false,
+    "total_reward": -11.02,
+    "steps": 2,
+    "epsilon": 0.19238531289396707,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 164,
+    "success": false,
+    "total_reward": -10.7,
+    "steps": 2,
+    "epsilon": 0.1904614597650274,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 165,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.1885568451673771,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 166,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.18667127671570333,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 167,
+    "success": true,
+    "total_reward": 12.46875,
+    "steps": 4,
+    "epsilon": 0.18480456394854633,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 168,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.18295651830906084,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 169,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.18112695312597024,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 170,
+    "success": true,
+    "total_reward": 12.6425,
+    "steps": 3,
+    "epsilon": 0.17931568359471053,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 171,
+    "success": false,
+    "total_reward": -10.350000000000001,
+    "steps": 2,
+    "epsilon": 0.17752252675876343,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 172,
+    "success": false,
+    "total_reward": -10.5,
+    "steps": 4,
+    "epsilon": 0.1757473014911758,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 173,
+    "success": false,
+    "total_reward": -10.65,
+    "steps": 2,
+    "epsilon": 0.17398982847626404,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 174,
+    "success": false,
+    "total_reward": -11.2,
+    "steps": 1,
+    "epsilon": 0.17224993019150137,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 175,
+    "success": true,
+    "total_reward": 12.285,
+    "steps": 5,
+    "epsilon": 0.17052743088958638,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 176,
+    "success": true,
+    "total_reward": 12.85625,
+    "steps": 2,
+    "epsilon": 0.1688221565806905,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 177,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.16713393501488358,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 178,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.16546259566473476,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 179,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.16380796970808742,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 180,
+    "success": true,
+    "total_reward": 11.36625,
+    "steps": 10,
+    "epsilon": 0.6960300227856151,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 181,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.6946379627400439,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 182,
+    "success": false,
+    "total_reward": -10.950000000000001,
+    "steps": 2,
+    "epsilon": 0.6932486868145638,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 183,
+    "success": false,
+    "total_reward": -11.52,
+    "steps": 4,
+    "epsilon": 0.6918621894409346,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 184,
+    "success": false,
+    "total_reward": -11.399999999999999,
+    "steps": 3,
+    "epsilon": 0.6904784650620528,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 185,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.6890975081319287,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 186,
+    "success": false,
+    "total_reward": -10.7,
+    "steps": 2,
+    "epsilon": 0.6877193131156648,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 187,
+    "success": true,
+    "total_reward": 12.14125,
+    "steps": 6,
+    "epsilon": 0.6863438744894335,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 188,
+    "success": false,
+    "total_reward": -11.17,
+    "steps": 7,
+    "epsilon": 0.6849711867404545,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 189,
+    "success": false,
+    "total_reward": -11.76,
+    "steps": 13,
+    "epsilon": 0.6836012443669738,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 190,
+    "success": false,
+    "total_reward": -11.36,
+    "steps": 9,
+    "epsilon": 0.6822340418782398,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 191,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.6808695737944833,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 192,
+    "success": false,
+    "total_reward": -11.8,
+    "steps": 14,
+    "epsilon": 0.6795078346468943,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 193,
+    "success": false,
+    "total_reward": -11.02,
+    "steps": 6,
+    "epsilon": 0.6781488189776006,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 194,
+    "success": false,
+    "total_reward": -12.22,
+    "steps": 19,
+    "epsilon": 0.6767925213396453,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 195,
+    "success": true,
+    "total_reward": 12.14125,
+    "steps": 6,
+    "epsilon": 0.675438936296966,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 196,
+    "success": false,
+    "total_reward": -10.350000000000001,
+    "steps": 2,
+    "epsilon": 0.6740880584243721,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 197,
+    "success": false,
+    "total_reward": -11.61,
+    "steps": 12,
+    "epsilon": 0.6727398823075234,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 198,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.6713944025429083,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 199,
+    "success": false,
+    "total_reward": -11.2,
+    "steps": 1,
+    "epsilon": 0.6700516137378224,
+    "maze_size": 4,
+    "holes_count": 4
+  },
+  {
+    "episode": 200,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.6687115105103468,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 201,
+    "success": false,
+    "total_reward": -10.47,
+    "steps": 3,
+    "epsilon": 0.6673740874893261,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 202,
+    "success": false,
+    "total_reward": -13.66,
+    "steps": 24,
+    "epsilon": 0.6660393393143474,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 203,
+    "success": false,
+    "total_reward": -3.9500000000000015,
+    "steps": 32,
+    "epsilon": 0.6647072606357187,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 204,
+    "success": false,
+    "total_reward": -11.6,
+    "steps": 2,
+    "epsilon": 0.6633778461144474,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 205,
+    "success": true,
+    "total_reward": 11.68375,
+    "steps": 8,
+    "epsilon": 0.6620510904222185,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 206,
+    "success": false,
+    "total_reward": -11.17,
+    "steps": 4,
+    "epsilon": 0.660726988241374,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 207,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.6594055342648912,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 208,
+    "success": true,
+    "total_reward": 12.6125,
+    "steps": 3,
+    "epsilon": 0.6580867231963614,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 209,
+    "success": false,
+    "total_reward": -10.950000000000001,
+    "steps": 2,
+    "epsilon": 0.6567705497499688,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 210,
+    "success": false,
+    "total_reward": -11.14,
+    "steps": 3,
+    "epsilon": 0.6554570086504687,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 211,
+    "success": true,
+    "total_reward": 11.9675,
+    "steps": 7,
+    "epsilon": 0.6541460946331679,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 212,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.6528378024439015,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 213,
+    "success": false,
+    "total_reward": -11.15,
+    "steps": 4,
+    "epsilon": 0.6515321268390137,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 214,
+    "success": false,
+    "total_reward": -13.15,
+    "steps": 18,
+    "epsilon": 0.6502290625853357,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 215,
+    "success": false,
+    "total_reward": -10.950000000000001,
+    "steps": 2,
+    "epsilon": 0.6489286044601651,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 216,
+    "success": true,
+    "total_reward": 12.44875,
+    "steps": 4,
+    "epsilon": 0.6476307472512448,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 217,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.6463354857567422,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 218,
+    "success": true,
+    "total_reward": 12.6425,
+    "steps": 3,
+    "epsilon": 0.6450428147852287,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 219,
+    "success": true,
+    "total_reward": 12.80625,
+    "steps": 2,
+    "epsilon": 0.6437527291556583,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 220,
+    "success": false,
+    "total_reward": -11.24,
+    "steps": 4,
+    "epsilon": 0.6424652236973469,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 221,
+    "success": false,
+    "total_reward": -10.950000000000001,
+    "steps": 2,
+    "epsilon": 0.6411802932499522,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 222,
+    "success": true,
+    "total_reward": 12.46875,
+    "steps": 4,
+    "epsilon": 0.6398979326634524,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 223,
+    "success": false,
+    "total_reward": -11.68,
+    "steps": 10,
+    "epsilon": 0.6386181367981255,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 224,
+    "success": true,
+    "total_reward": 10.28375,
+    "steps": 16,
+    "epsilon": 0.6373409005245293,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 225,
+    "success": false,
+    "total_reward": -11.62,
+    "steps": 2,
+    "epsilon": 0.6360662187234801,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 226,
+    "success": false,
+    "total_reward": -11.64,
+    "steps": 10,
+    "epsilon": 0.6347940862860332,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 227,
+    "success": true,
+    "total_reward": 11.44625,
+    "steps": 10,
+    "epsilon": 0.6335244981134611,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 228,
+    "success": false,
+    "total_reward": -11.6,
+    "steps": 2,
+    "epsilon": 0.6322574491172342,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 229,
+    "success": false,
+    "total_reward": -11.2,
+    "steps": 1,
+    "epsilon": 0.6309929342189998,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 230,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.6297309483505618,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 231,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.6284714864538606,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 232,
+    "success": true,
+    "total_reward": 9.7525,
+    "steps": 19,
+    "epsilon": 0.627214543480953,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 233,
+    "success": false,
+    "total_reward": -12.14,
+    "steps": 7,
+    "epsilon": 0.6259601143939909,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 234,
+    "success": true,
+    "total_reward": 12.305,
+    "steps": 5,
+    "epsilon": 0.6247081941652031,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 235,
+    "success": false,
+    "total_reward": -13.010000000000002,
+    "steps": 17,
+    "epsilon": 0.6234587777768725,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 236,
+    "success": false,
+    "total_reward": -11.15,
+    "steps": 4,
+    "epsilon": 0.6222118602213188,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 237,
+    "success": true,
+    "total_reward": 12.255,
+    "steps": 5,
+    "epsilon": 0.6209674365008762,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 238,
+    "success": false,
+    "total_reward": -12.030000000000001,
+    "steps": 14,
+    "epsilon": 0.6197255016278744,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 239,
+    "success": true,
+    "total_reward": 8.903749999999999,
+    "steps": 24,
+    "epsilon": 0.6184860506246187,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 240,
+    "success": false,
+    "total_reward": -11.62,
+    "steps": 2,
+    "epsilon": 0.6172490785233694,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 241,
+    "success": false,
+    "total_reward": -12.17,
+    "steps": 8,
+    "epsilon": 0.6160145803663226,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 242,
+    "success": false,
+    "total_reward": -11.31,
+    "steps": 5,
+    "epsilon": 0.6147825512055901,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 243,
+    "success": true,
+    "total_reward": 11.07875,
+    "steps": 12,
+    "epsilon": 0.6135529861031789,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 244,
+    "success": true,
+    "total_reward": 9.14125,
+    "steps": 22,
+    "epsilon": 0.6123258801309726,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 245,
+    "success": true,
+    "total_reward": 11.36625,
+    "steps": 10,
+    "epsilon": 0.6111012283707106,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 246,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.6098790259139691,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 247,
+    "success": true,
+    "total_reward": 12.49875,
+    "steps": 4,
+    "epsilon": 0.6086592678621412,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 248,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.6074419493264169,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 249,
+    "success": true,
+    "total_reward": 10.72125,
+    "steps": 14,
+    "epsilon": 0.6062270654277641,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 250,
+    "success": false,
+    "total_reward": -10.77,
+    "steps": 3,
+    "epsilon": 0.6050146112969085,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 251,
+    "success": false,
+    "total_reward": -11.66,
+    "steps": 14,
+    "epsilon": 0.6038045820743148,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 252,
+    "success": false,
+    "total_reward": -12.15,
+    "steps": 5,
+    "epsilon": 0.6025969729101661,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 253,
+    "success": false,
+    "total_reward": -12.82,
+    "steps": 26,
+    "epsilon": 0.6013917789643458,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 254,
+    "success": false,
+    "total_reward": -12.290000000000001,
+    "steps": 20,
+    "epsilon": 0.6001889954064171,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 255,
+    "success": false,
+    "total_reward": -11.299999999999999,
+    "steps": 2,
+    "epsilon": 0.5989886174156043,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 256,
+    "success": false,
+    "total_reward": -11.54,
+    "steps": 5,
+    "epsilon": 0.5977906401807731,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 257,
+    "success": false,
+    "total_reward": -11.59,
+    "steps": 5,
+    "epsilon": 0.5965950589004115,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 258,
+    "success": false,
+    "total_reward": -12.43,
+    "steps": 22,
+    "epsilon": 0.5954018687826107,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 259,
+    "success": false,
+    "total_reward": -11.24,
+    "steps": 5,
+    "epsilon": 0.5942110650450455,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 260,
+    "success": false,
+    "total_reward": -11.299999999999999,
+    "steps": 3,
+    "epsilon": 0.5930226429149554,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 261,
+    "success": false,
+    "total_reward": -12.31,
+    "steps": 18,
+    "epsilon": 0.5918365976291254,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 262,
+    "success": false,
+    "total_reward": -12.11,
+    "steps": 11,
+    "epsilon": 0.5906529244338672,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 263,
+    "success": false,
+    "total_reward": -11.190000000000001,
+    "steps": 4,
+    "epsilon": 0.5894716185849994,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 264,
+    "success": false,
+    "total_reward": -11.8,
+    "steps": 1,
+    "epsilon": 0.5882926753478295,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 265,
+    "success": false,
+    "total_reward": -12.31,
+    "steps": 6,
+    "epsilon": 0.5871160899971338,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 266,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.5859418578171396,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 267,
+    "success": false,
+    "total_reward": -14.610000000000001,
+    "steps": 32,
+    "epsilon": 0.5847699741015053,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 268,
+    "success": false,
+    "total_reward": -11.54,
+    "steps": 5,
+    "epsilon": 0.5836004341533022,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 269,
+    "success": false,
+    "total_reward": -11.02,
+    "steps": 2,
+    "epsilon": 0.5824332332849956,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 270,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.5812683668184256,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 271,
+    "success": false,
+    "total_reward": -11.32,
+    "steps": 5,
+    "epsilon": 0.5801058300847888,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 272,
+    "success": true,
+    "total_reward": 12.889999999999999,
+    "steps": 2,
+    "epsilon": 0.5789456184246192,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 273,
+    "success": false,
+    "total_reward": -11.34,
+    "steps": 5,
+    "epsilon": 0.5777877271877699,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 274,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.5766321517333944,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 275,
+    "success": false,
+    "total_reward": -10.94,
+    "steps": 5,
+    "epsilon": 0.5754788874299277,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 276,
+    "success": false,
+    "total_reward": -11.92,
+    "steps": 2,
+    "epsilon": 0.5743279296550678,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 277,
+    "success": false,
+    "total_reward": -11.29,
+    "steps": 10,
+    "epsilon": 0.5731792737957577,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 278,
+    "success": false,
+    "total_reward": -11.66,
+    "steps": 14,
+    "epsilon": 0.5720329152481661,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 279,
+    "success": false,
+    "total_reward": -12.209999999999999,
+    "steps": 12,
+    "epsilon": 0.5708888494176698,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 280,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.5697470717188344,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 281,
+    "success": false,
+    "total_reward": -11.07,
+    "steps": 3,
+    "epsilon": 0.5686075775753967,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 282,
+    "success": false,
+    "total_reward": -13.58,
+    "steps": 27,
+    "epsilon": 0.5674703624202461,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 283,
+    "success": false,
+    "total_reward": -10.950000000000001,
+    "steps": 2,
+    "epsilon": 0.5663354216954055,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 284,
+    "success": false,
+    "total_reward": -5.5,
+    "steps": 50,
+    "epsilon": 0.5652027508520147,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 285,
+    "success": true,
+    "total_reward": 8.549999999999999,
+    "steps": 31,
+    "epsilon": 0.5640723453503106,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 286,
+    "success": false,
+    "total_reward": -10.350000000000001,
+    "steps": 2,
+    "epsilon": 0.56294420065961,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 287,
+    "success": false,
+    "total_reward": -10.719999999999999,
+    "steps": 2,
+    "epsilon": 0.5618183122582908,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 288,
+    "success": true,
+    "total_reward": 9.71,
+    "steps": 24,
+    "epsilon": 0.5606946756337743,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 289,
+    "success": false,
+    "total_reward": -10.82,
+    "steps": 4,
+    "epsilon": 0.5595732862825067,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 290,
+    "success": false,
+    "total_reward": -11.24,
+    "steps": 5,
+    "epsilon": 0.5584541397099416,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 291,
+    "success": false,
+    "total_reward": -11.8,
+    "steps": 1,
+    "epsilon": 0.5573372314305217,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 292,
+    "success": false,
+    "total_reward": -14.62,
+    "steps": 39,
+    "epsilon": 0.5562225569676608,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 293,
+    "success": false,
+    "total_reward": -11.73,
+    "steps": 15,
+    "epsilon": 0.5551101118537255,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 294,
+    "success": false,
+    "total_reward": -10.450000000000001,
+    "steps": 3,
+    "epsilon": 0.553999891630018,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 295,
+    "success": false,
+    "total_reward": -10.719999999999999,
+    "steps": 2,
+    "epsilon": 0.5528918918467579,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 296,
+    "success": false,
+    "total_reward": -15.319999999999999,
+    "steps": 47,
+    "epsilon": 0.5517861080630644,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 297,
+    "success": false,
+    "total_reward": -10.950000000000001,
+    "steps": 2,
+    "epsilon": 0.5506825358469383,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 298,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.5495811707752444,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 299,
+    "success": false,
+    "total_reward": -10.85,
+    "steps": 5,
+    "epsilon": 0.5484820084336939,
+    "maze_size": 5,
+    "holes_count": 3
+  },
+  {
+    "episode": 0,
+    "success": true,
+    "total_reward": 12.496666666666666,
+    "steps": 3,
+    "epsilon": 0.98,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 1,
+    "success": false,
+    "total_reward": -10.350000000000001,
+    "steps": 2,
+    "epsilon": 0.9603999999999999,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 2,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.9411919999999999,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 3,
+    "success": false,
+    "total_reward": -10.350000000000001,
+    "steps": 2,
+    "epsilon": 0.9223681599999999,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 4,
+    "success": true,
+    "total_reward": 12.733333333333333,
+    "steps": 2,
+    "epsilon": 0.9039207967999998,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 5,
+    "success": false,
+    "total_reward": -11.02,
+    "steps": 2,
+    "epsilon": 0.8858423808639999,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 6,
+    "success": true,
+    "total_reward": 12.466666666666667,
+    "steps": 3,
+    "epsilon": 0.8681255332467199,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 7,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.8507630225817855,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 8,
+    "success": false,
+    "total_reward": -11.22,
+    "steps": 4,
+    "epsilon": 0.8337477621301498,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 9,
+    "success": true,
+    "total_reward": 10.926666666666666,
+    "steps": 9,
+    "epsilon": 0.8170728068875468,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 10,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.8007313507497957,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 11,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.7847167237348,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 12,
+    "success": false,
+    "total_reward": -11.02,
+    "steps": 2,
+    "epsilon": 0.7690223892601038,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 13,
+    "success": false,
+    "total_reward": -10.67,
+    "steps": 5,
+    "epsilon": 0.7536419414749017,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 14,
+    "success": true,
+    "total_reward": 10.996666666666666,
+    "steps": 9,
+    "epsilon": 0.7385691026454037,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 15,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.7237977205924957,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 16,
+    "success": false,
+    "total_reward": -11.47,
+    "steps": 7,
+    "epsilon": 0.7093217661806457,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 17,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.6951353308570327,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 18,
+    "success": true,
+    "total_reward": 12.566666666666666,
+    "steps": 3,
+    "epsilon": 0.6812326242398921,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 19,
+    "success": true,
+    "total_reward": 12.733333333333333,
+    "steps": 2,
+    "epsilon": 0.6676079717550942,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 20,
+    "success": true,
+    "total_reward": 12.713333333333333,
+    "steps": 2,
+    "epsilon": 0.6542558123199923,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 21,
+    "success": false,
+    "total_reward": -11.02,
+    "steps": 2,
+    "epsilon": 0.6411706960735924,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 22,
+    "success": true,
+    "total_reward": 12.733333333333333,
+    "steps": 2,
+    "epsilon": 0.6283472821521205,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 23,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.6157803365090783,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 24,
+    "success": false,
+    "total_reward": -11.33,
+    "steps": 13,
+    "epsilon": 0.6034647297788966,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 25,
+    "success": false,
+    "total_reward": -11.02,
+    "steps": 2,
+    "epsilon": 0.5913954351833187,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 26,
+    "success": true,
+    "total_reward": 12.013333333333334,
+    "steps": 5,
+    "epsilon": 0.5795675264796524,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 27,
+    "success": false,
+    "total_reward": -10.350000000000001,
+    "steps": 2,
+    "epsilon": 0.5679761759500592,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 28,
+    "success": false,
+    "total_reward": -10.350000000000001,
+    "steps": 2,
+    "epsilon": 0.5566166524310581,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 29,
+    "success": false,
+    "total_reward": -11.0,
+    "steps": 2,
+    "epsilon": 0.5454843193824369,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 30,
+    "success": true,
+    "total_reward": 11.963333333333335,
+    "steps": 5,
+    "epsilon": 0.5345746329947881,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 31,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.5238831403348924,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 32,
+    "success": true,
+    "total_reward": 12.466666666666667,
+    "steps": 3,
+    "epsilon": 0.5134054775281945,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 33,
+    "success": true,
+    "total_reward": 12.2,
+    "steps": 4,
+    "epsilon": 0.5031373679776306,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 34,
+    "success": true,
+    "total_reward": 12.783333333333331,
+    "steps": 2,
+    "epsilon": 0.493074620618078,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 35,
+    "success": false,
+    "total_reward": -10.350000000000001,
+    "steps": 2,
+    "epsilon": 0.48321312820571644,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 36,
+    "success": false,
+    "total_reward": -11.02,
+    "steps": 2,
+    "epsilon": 0.4735488656416021,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 37,
+    "success": false,
+    "total_reward": -11.02,
+    "steps": 2,
+    "epsilon": 0.46407788832877006,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 38,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.4547963305621946,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 39,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.44570040395095073,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 40,
+    "success": false,
+    "total_reward": -10.42,
+    "steps": 2,
+    "epsilon": 0.4367863958719317,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 41,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.42805066795449304,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 42,
+    "success": true,
+    "total_reward": 12.516666666666666,
+    "steps": 3,
+    "epsilon": 0.41948965459540316,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 43,
+    "success": false,
+    "total_reward": -11.440000000000001,
+    "steps": 6,
+    "epsilon": 0.41109986150349515,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 44,
+    "success": true,
+    "total_reward": 12.3,
+    "steps": 4,
+    "epsilon": 0.40287786427342526,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 45,
+    "success": true,
+    "total_reward": 9.376666666666665,
+    "steps": 15,
+    "epsilon": 0.39482030698795667,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 46,
+    "success": false,
+    "total_reward": -10.350000000000001,
+    "steps": 2,
+    "epsilon": 0.38692390084819756,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 47,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.3791854228312336,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 48,
+    "success": false,
+    "total_reward": -10.350000000000001,
+    "steps": 2,
+    "epsilon": 0.37160171437460887,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 49,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.36416968008711675,
+    "maze_size": 3,
+    "holes_count": 2
+  },
+  {
+    "episode": 50,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.3568862864853744,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 51,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.3497485607556669,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 52,
+    "success": false,
+    "total_reward": -10.350000000000001,
+    "steps": 2,
+    "epsilon": 0.34275358954055357,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 53,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.3358985177497425,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 54,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.32918054739474767,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 55,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.32259693644685267,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 56,
+    "success": false,
+    "total_reward": -10.719999999999999,
+    "steps": 2,
+    "epsilon": 0.3161449977179156,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 57,
+    "success": true,
+    "total_reward": 12.496666666666666,
+    "steps": 3,
+    "epsilon": 0.3098220977635573,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 58,
+    "success": false,
+    "total_reward": -11.02,
+    "steps": 5,
+    "epsilon": 0.30362565580828615,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 59,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.2975531426921204,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 60,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.5416850759668536,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 61,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.536268225207185,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 62,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.5309055429551132,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 63,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.525596487525562,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 64,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.5203405226503064,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 65,
+    "success": false,
+    "total_reward": -10.0,
+    "steps": 1,
+    "epsilon": 0.5151371174238033,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 66,
+    "success": false,
+    "total_reward": -11.02,
+    "steps": 5,
+    "epsilon": 0.5099857462495653,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 67,
+    "success": false,
+    "total_reward": -10.92,
+    "steps": 4,
+    "epsilon": 0.5048858887870696,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 68,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.4998370298991989,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 69,
+    "success": false,
+    "total_reward": -10.0,
+    "steps": 1,
+    "epsilon": 0.49483865960020695,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 70,
+    "success": false,
+    "total_reward": -10.7,
+    "steps": 2,
+    "epsilon": 0.4898902730042049,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 71,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.48499137027416284,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 72,
+    "success": false,
+    "total_reward": -10.719999999999999,
+    "steps": 2,
+    "epsilon": 0.4801414565714212,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 73,
+    "success": false,
+    "total_reward": -10.42,
+    "steps": 2,
+    "epsilon": 0.475340042005707,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 74,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.4705866415856499,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 75,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.46588077516979337,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 76,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.46122196741809546,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 77,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.4566097477439145,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 78,
+    "success": false,
+    "total_reward": -10.0,
+    "steps": 1,
+    "epsilon": 0.45204365026647536,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 79,
+    "success": true,
+    "total_reward": 12.516666666666666,
+    "steps": 3,
+    "epsilon": 0.4475232137638106,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 80,
+    "success": true,
+    "total_reward": 12.733333333333333,
+    "steps": 2,
+    "epsilon": 0.4430479816261725,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 81,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.43861750180991077,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 82,
+    "success": false,
+    "total_reward": -11.15,
+    "steps": 10,
+    "epsilon": 0.43423132679181164,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 83,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.4298890135238935,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 84,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.4255901233886546,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 85,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.42133422215476807,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 86,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.41712087993322033,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 87,
+    "success": false,
+    "total_reward": -10.7,
+    "steps": 2,
+    "epsilon": 0.41294967113388814,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 88,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.40882017442254925,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 89,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.4047319726783238,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 90,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.40068465295154054,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 91,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.39667780642202516,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 92,
+    "success": false,
+    "total_reward": -10.450000000000001,
+    "steps": 3,
+    "epsilon": 0.39271102835780486,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 93,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.3887839180742268,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 94,
+    "success": false,
+    "total_reward": -10.799999999999999,
+    "steps": 3,
+    "epsilon": 0.38489607889348454,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 95,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.38104711810454966,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 96,
+    "success": false,
+    "total_reward": -11.09,
+    "steps": 9,
+    "epsilon": 0.37723664692350417,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 97,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.3734642804542691,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 98,
+    "success": false,
+    "total_reward": -10.690000000000001,
+    "steps": 5,
+    "epsilon": 0.36972963764972644,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 99,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.36603234127322914,
+    "maze_size": 3,
+    "holes_count": 5
+  },
+  {
+    "episode": 100,
+    "success": false,
+    "total_reward": -11.5,
+    "steps": 1,
+    "epsilon": 0.3623720178604969,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 101,
+    "success": false,
+    "total_reward": -10.82,
+    "steps": 3,
+    "epsilon": 0.3587482976818919,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 102,
+    "success": false,
+    "total_reward": -11.5,
+    "steps": 1,
+    "epsilon": 0.355160814705073,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 103,
+    "success": false,
+    "total_reward": -10.65,
+    "steps": 2,
+    "epsilon": 0.35160920655802225,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 104,
+    "success": false,
+    "total_reward": -11.11,
+    "steps": 6,
+    "epsilon": 0.348093114492442,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 105,
+    "success": false,
+    "total_reward": -10.65,
+    "steps": 2,
+    "epsilon": 0.3446121833475176,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 106,
+    "success": true,
+    "total_reward": 12.5925,
+    "steps": 3,
+    "epsilon": 0.3411660615140424,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 107,
+    "success": false,
+    "total_reward": -11.74,
+    "steps": 3,
+    "epsilon": 0.337754400898902,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 108,
+    "success": false,
+    "total_reward": -10.65,
+    "steps": 2,
+    "epsilon": 0.334376856889913,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 109,
+    "success": false,
+    "total_reward": -10.799999999999999,
+    "steps": 4,
+    "epsilon": 0.33103308832101386,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 110,
+    "success": false,
+    "total_reward": -11.5,
+    "steps": 11,
+    "epsilon": 0.3277227574378037,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 111,
+    "success": false,
+    "total_reward": -10.77,
+    "steps": 3,
+    "epsilon": 0.3244455298634257,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 112,
+    "success": false,
+    "total_reward": -11.55,
+    "steps": 2,
+    "epsilon": 0.3212010745647914,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 113,
+    "success": false,
+    "total_reward": -11.5,
+    "steps": 1,
+    "epsilon": 0.3179890638191435,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 114,
+    "success": false,
+    "total_reward": -11.79,
+    "steps": 7,
+    "epsilon": 0.31480917318095203,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 115,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.3116610814491425,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 116,
+    "success": true,
+    "total_reward": 12.80625,
+    "steps": 2,
+    "epsilon": 0.30854447063465107,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 117,
+    "success": true,
+    "total_reward": 11.9475,
+    "steps": 7,
+    "epsilon": 0.30545902592830454,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 118,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.30240443566902153,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 119,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.2993803913123313,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 120,
+    "success": false,
+    "total_reward": -12.82,
+    "steps": 14,
+    "epsilon": 0.296386587399208,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 121,
+    "success": false,
+    "total_reward": -11.54,
+    "steps": 4,
+    "epsilon": 0.2934227215252159,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 122,
+    "success": false,
+    "total_reward": -11.5,
+    "steps": 1,
+    "epsilon": 0.29048849430996376,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 123,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.2875836093668641,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 124,
+    "success": false,
+    "total_reward": -10.65,
+    "steps": 2,
+    "epsilon": 0.28470777327319546,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 125,
+    "success": false,
+    "total_reward": -11.09,
+    "steps": 6,
+    "epsilon": 0.2818606955404635,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 126,
+    "success": true,
+    "total_reward": 12.7125,
+    "steps": 3,
+    "epsilon": 0.27904208858505886,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 127,
+    "success": false,
+    "total_reward": -10.969999999999999,
+    "steps": 6,
+    "epsilon": 0.2762516676992083,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 128,
+    "success": false,
+    "total_reward": -11.02,
+    "steps": 6,
+    "epsilon": 0.2734891510222162,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 129,
+    "success": false,
+    "total_reward": -10.65,
+    "steps": 2,
+    "epsilon": 0.27075425951199406,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 130,
+    "success": false,
+    "total_reward": -10.65,
+    "steps": 2,
+    "epsilon": 0.2680467169168741,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 131,
+    "success": false,
+    "total_reward": -11.07,
+    "steps": 8,
+    "epsilon": 0.26536624974770534,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 132,
+    "success": false,
+    "total_reward": -10.0,
+    "steps": 1,
+    "epsilon": 0.2627125872502283,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 133,
+    "success": false,
+    "total_reward": -11.92,
+    "steps": 5,
+    "epsilon": 0.260085461377726,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 134,
+    "success": false,
+    "total_reward": -11.56,
+    "steps": 12,
+    "epsilon": 0.2574846067639488,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 135,
+    "success": false,
+    "total_reward": -11.6,
+    "steps": 2,
+    "epsilon": 0.2549097606963093,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 136,
+    "success": false,
+    "total_reward": -11.5,
+    "steps": 1,
+    "epsilon": 0.2523606630893462,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 137,
+    "success": false,
+    "total_reward": -11.77,
+    "steps": 4,
+    "epsilon": 0.24983705645845272,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 138,
+    "success": false,
+    "total_reward": -11.82,
+    "steps": 4,
+    "epsilon": 0.24733868589386818,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 139,
+    "success": false,
+    "total_reward": -11.2,
+    "steps": 1,
+    "epsilon": 0.24486529903492948,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 140,
+    "success": false,
+    "total_reward": -11.2,
+    "steps": 1,
+    "epsilon": 0.2424166460445802,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 141,
+    "success": false,
+    "total_reward": -11.319999999999999,
+    "steps": 2,
+    "epsilon": 0.2399924795841344,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 142,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.23759255478829305,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 143,
+    "success": false,
+    "total_reward": -10.65,
+    "steps": 2,
+    "epsilon": 0.2352166292404101,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 144,
+    "success": false,
+    "total_reward": -10.65,
+    "steps": 2,
+    "epsilon": 0.23286446294800603,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 145,
+    "success": false,
+    "total_reward": -11.469999999999999,
+    "steps": 4,
+    "epsilon": 0.23053581831852593,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 146,
+    "success": false,
+    "total_reward": -10.719999999999999,
+    "steps": 2,
+    "epsilon": 0.22823046013534068,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 147,
+    "success": false,
+    "total_reward": -10.65,
+    "steps": 2,
+    "epsilon": 0.22594815553398728,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 148,
+    "success": false,
+    "total_reward": -11.55,
+    "steps": 2,
+    "epsilon": 0.22368867397864742,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 149,
+    "success": false,
+    "total_reward": -11.5,
+    "steps": 1,
+    "epsilon": 0.22145178723886091,
+    "maze_size": 4,
+    "holes_count": 5
+  },
+  {
+    "episode": 150,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.2192372693664723,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 151,
+    "success": true,
+    "total_reward": 12.42875,
+    "steps": 4,
+    "epsilon": 0.21704489667280757,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 152,
+    "success": false,
+    "total_reward": -11.0,
+    "steps": 2,
+    "epsilon": 0.2148744477060795,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 153,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.2127257032290187,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 154,
+    "success": false,
+    "total_reward": -11.02,
+    "steps": 2,
+    "epsilon": 0.21059844619672852,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 155,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.20849246173476124,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 156,
+    "success": false,
+    "total_reward": -11.02,
+    "steps": 2,
+    "epsilon": 0.20640753711741364,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 157,
+    "success": true,
+    "total_reward": 11.2225,
+    "steps": 11,
+    "epsilon": 0.20434346174623946,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 158,
+    "success": true,
+    "total_reward": 12.85625,
+    "steps": 2,
+    "epsilon": 0.2023000271287771,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 159,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.20027702685748933,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 160,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.1982742565889144,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 161,
+    "success": true,
+    "total_reward": 12.49875,
+    "steps": 4,
+    "epsilon": 0.19629151402302528,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 162,
+    "success": true,
+    "total_reward": 12.78625,
+    "steps": 2,
+    "epsilon": 0.19432859888279502,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 163,
+    "success": false,
+    "total_reward": -11.0,
+    "steps": 2,
+    "epsilon": 0.19238531289396707,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 164,
+    "success": false,
+    "total_reward": -11.02,
+    "steps": 2,
+    "epsilon": 0.1904614597650274,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 165,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.1885568451673771,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 166,
+    "success": true,
+    "total_reward": 11.9475,
+    "steps": 7,
+    "epsilon": 0.18667127671570333,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 167,
+    "success": false,
+    "total_reward": -11.0,
+    "steps": 2,
+    "epsilon": 0.18480456394854633,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 168,
+    "success": false,
+    "total_reward": -11.120000000000001,
+    "steps": 3,
+    "epsilon": 0.18295651830906084,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 169,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.18112695312597024,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 170,
+    "success": true,
+    "total_reward": 12.46875,
+    "steps": 4,
+    "epsilon": 0.17931568359471053,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 171,
+    "success": false,
+    "total_reward": -10.350000000000001,
+    "steps": 2,
+    "epsilon": 0.17752252675876343,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 172,
+    "success": false,
+    "total_reward": -11.120000000000001,
+    "steps": 3,
+    "epsilon": 0.1757473014911758,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 173,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.17398982847626404,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 174,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.17224993019150137,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 175,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.17052743088958638,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 176,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.1688221565806905,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 177,
+    "success": false,
+    "total_reward": -11.07,
+    "steps": 3,
+    "epsilon": 0.16713393501488358,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 178,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.16546259566473476,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 179,
+    "success": false,
+    "total_reward": -12.120000000000001,
+    "steps": 14,
+    "epsilon": 0.16380796970808742,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 180,
+    "success": true,
+    "total_reward": 12.85625,
+    "steps": 2,
+    "epsilon": 0.6960300227856151,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 181,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.6946379627400439,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 182,
+    "success": false,
+    "total_reward": -11.09,
+    "steps": 10,
+    "epsilon": 0.6932486868145638,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 183,
+    "success": true,
+    "total_reward": 12.7125,
+    "steps": 3,
+    "epsilon": 0.6918621894409346,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 184,
+    "success": false,
+    "total_reward": -11.66,
+    "steps": 10,
+    "epsilon": 0.6904784650620528,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 185,
+    "success": false,
+    "total_reward": -11.42,
+    "steps": 7,
+    "epsilon": 0.6890975081319287,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 186,
+    "success": false,
+    "total_reward": -11.07,
+    "steps": 3,
+    "epsilon": 0.6877193131156648,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 187,
+    "success": false,
+    "total_reward": -10.3,
+    "steps": 1,
+    "epsilon": 0.6863438744894335,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 188,
+    "success": false,
+    "total_reward": -11.370000000000001,
+    "steps": 6,
+    "epsilon": 0.6849711867404545,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 189,
+    "success": true,
+    "total_reward": 11.2825,
+    "steps": 11,
+    "epsilon": 0.6836012443669738,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 190,
+    "success": false,
+    "total_reward": -10.75,
+    "steps": 6,
+    "epsilon": 0.6822340418782398,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 191,
+    "success": false,
+    "total_reward": -11.66,
+    "steps": 9,
+    "epsilon": 0.6808695737944833,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 192,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.6795078346468943,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 193,
+    "success": true,
+    "total_reward": 12.305,
+    "steps": 5,
+    "epsilon": 0.6781488189776006,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 194,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.6767925213396453,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 195,
+    "success": false,
+    "total_reward": -11.46,
+    "steps": 7,
+    "epsilon": 0.675438936296966,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 196,
+    "success": false,
+    "total_reward": -10.4,
+    "steps": 2,
+    "epsilon": 0.6740880584243721,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 197,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.6727398823075234,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 198,
+    "success": false,
+    "total_reward": -11.02,
+    "steps": 2,
+    "epsilon": 0.6713944025429083,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 199,
+    "success": false,
+    "total_reward": -10.350000000000001,
+    "steps": 2,
+    "epsilon": 0.6700516137378224,
+    "maze_size": 4,
+    "holes_count": 3
+  },
+  {
+    "episode": 200,
+    "success": false,
+    "total_reward": -11.65,
+    "steps": 14,
+    "epsilon": 0.6687115105103468,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 201,
+    "success": false,
+    "total_reward": -10.6,
+    "steps": 1,
+    "epsilon": 0.6673740874893261,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 202,
+    "success": false,
+    "total_reward": -3.8600000000000008,
+    "steps": 32,
+    "epsilon": 0.6660393393143474,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 203,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.6647072606357187,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 204,
+    "success": false,
+    "total_reward": -11.55,
+    "steps": 13,
+    "epsilon": 0.6633778461144474,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 205,
+    "success": false,
+    "total_reward": -11.04,
+    "steps": 6,
+    "epsilon": 0.6620510904222185,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 206,
+    "success": false,
+    "total_reward": -3.8200000000000007,
+    "steps": 32,
+    "epsilon": 0.660726988241374,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 207,
+    "success": false,
+    "total_reward": -11.31,
+    "steps": 10,
+    "epsilon": 0.6594055342648912,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 208,
+    "success": false,
+    "total_reward": -13.32,
+    "steps": 31,
+    "epsilon": 0.6580867231963614,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 209,
+    "success": false,
+    "total_reward": -3.7700000000000014,
+    "steps": 32,
+    "epsilon": 0.6567705497499688,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 210,
+    "success": false,
+    "total_reward": -3.6800000000000015,
+    "steps": 32,
+    "epsilon": 0.6554570086504687,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 211,
+    "success": false,
+    "total_reward": -10.65,
+    "steps": 2,
+    "epsilon": 0.6541460946331679,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 212,
+    "success": false,
+    "total_reward": -11.8,
+    "steps": 15,
+    "epsilon": 0.6528378024439015,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 213,
+    "success": false,
+    "total_reward": -11.29,
+    "steps": 9,
+    "epsilon": 0.6515321268390137,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 214,
+    "success": false,
+    "total_reward": -11.31,
+    "steps": 10,
+    "epsilon": 0.6502290625853357,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 215,
+    "success": false,
+    "total_reward": -11.31,
+    "steps": 9,
+    "epsilon": 0.6489286044601651,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 216,
+    "success": false,
+    "total_reward": -10.0,
+    "steps": 1,
+    "epsilon": 0.6476307472512448,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 217,
+    "success": false,
+    "total_reward": -11.93,
+    "steps": 17,
+    "epsilon": 0.6463354857567422,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 218,
+    "success": false,
+    "total_reward": -10.719999999999999,
+    "steps": 2,
+    "epsilon": 0.6450428147852287,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 219,
+    "success": false,
+    "total_reward": -10.75,
+    "steps": 3,
+    "epsilon": 0.6437527291556583,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 220,
+    "success": false,
+    "total_reward": -12.97,
+    "steps": 28,
+    "epsilon": 0.6424652236973469,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 221,
+    "success": false,
+    "total_reward": -10.75,
+    "steps": 3,
+    "epsilon": 0.6411802932499522,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 222,
+    "success": false,
+    "total_reward": -11.84,
+    "steps": 15,
+    "epsilon": 0.6398979326634524,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 223,
+    "success": false,
+    "total_reward": -10.0,
+    "steps": 1,
+    "epsilon": 0.6386181367981255,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 224,
+    "success": false,
+    "total_reward": -11.19,
+    "steps": 8,
+    "epsilon": 0.6373409005245293,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 225,
+    "success": false,
+    "total_reward": -11.14,
+    "steps": 8,
+    "epsilon": 0.6360662187234801,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 226,
+    "success": false,
+    "total_reward": -10.719999999999999,
+    "steps": 2,
+    "epsilon": 0.6347940862860332,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 227,
+    "success": false,
+    "total_reward": -11.04,
+    "steps": 7,
+    "epsilon": 0.6335244981134611,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 228,
+    "success": false,
+    "total_reward": -12.1,
+    "steps": 19,
+    "epsilon": 0.6322574491172342,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 229,
+    "success": false,
+    "total_reward": -10.65,
+    "steps": 2,
+    "epsilon": 0.6309929342189998,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 230,
+    "success": false,
+    "total_reward": -12.91,
+    "steps": 28,
+    "epsilon": 0.6297309483505618,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 231,
+    "success": false,
+    "total_reward": -10.77,
+    "steps": 3,
+    "epsilon": 0.6284714864538606,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 232,
+    "success": false,
+    "total_reward": -10.65,
+    "steps": 2,
+    "epsilon": 0.627214543480953,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 233,
+    "success": false,
+    "total_reward": -10.82,
+    "steps": 3,
+    "epsilon": 0.6259601143939909,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 234,
+    "success": false,
+    "total_reward": -11.61,
+    "steps": 12,
+    "epsilon": 0.6247081941652031,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 235,
+    "success": false,
+    "total_reward": -11.870000000000001,
+    "steps": 16,
+    "epsilon": 0.6234587777768725,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 236,
+    "success": false,
+    "total_reward": -10.0,
+    "steps": 1,
+    "epsilon": 0.6222118602213188,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 237,
+    "success": false,
+    "total_reward": -11.53,
+    "steps": 13,
+    "epsilon": 0.6209674365008762,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 238,
+    "success": false,
+    "total_reward": -10.799999999999999,
+    "steps": 5,
+    "epsilon": 0.6197255016278744,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 239,
+    "success": false,
+    "total_reward": -3.990000000000001,
+    "steps": 32,
+    "epsilon": 0.6184860506246187,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 240,
+    "success": false,
+    "total_reward": -11.62,
+    "steps": 13,
+    "epsilon": 0.6172490785233694,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 241,
+    "success": false,
+    "total_reward": -10.99,
+    "steps": 6,
+    "epsilon": 0.6160145803663226,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 242,
+    "success": false,
+    "total_reward": -3.790000000000001,
+    "steps": 32,
+    "epsilon": 0.6147825512055901,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 243,
+    "success": false,
+    "total_reward": -10.99,
+    "steps": 5,
+    "epsilon": 0.6135529861031789,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 244,
+    "success": false,
+    "total_reward": -3.7200000000000006,
+    "steps": 32,
+    "epsilon": 0.6123258801309726,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 245,
+    "success": false,
+    "total_reward": -10.719999999999999,
+    "steps": 2,
+    "epsilon": 0.6111012283707106,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 246,
+    "success": false,
+    "total_reward": -11.629999999999999,
+    "steps": 14,
+    "epsilon": 0.6098790259139691,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 247,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.6086592678621412,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 248,
+    "success": false,
+    "total_reward": -3.8900000000000015,
+    "steps": 32,
+    "epsilon": 0.6074419493264169,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 249,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.6062270654277641,
+    "maze_size": 4,
+    "holes_count": 2
+  },
+  {
+    "episode": 250,
+    "success": false,
+    "total_reward": -11.72,
+    "steps": 3,
+    "epsilon": 0.6050146112969085,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 251,
+    "success": false,
+    "total_reward": -12.5,
+    "steps": 5,
+    "epsilon": 0.6038045820743148,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 252,
+    "success": false,
+    "total_reward": -11.86,
+    "steps": 4,
+    "epsilon": 0.6025969729101661,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 253,
+    "success": false,
+    "total_reward": -12.610000000000001,
+    "steps": 20,
+    "epsilon": 0.6013917789643458,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 254,
+    "success": false,
+    "total_reward": -12.13,
+    "steps": 8,
+    "epsilon": 0.6001889954064171,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 255,
+    "success": false,
+    "total_reward": -11.75,
+    "steps": 4,
+    "epsilon": 0.5989886174156043,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 256,
+    "success": false,
+    "total_reward": -11.55,
+    "steps": 2,
+    "epsilon": 0.5977906401807731,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 257,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.5965950589004115,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 258,
+    "success": false,
+    "total_reward": -11.62,
+    "steps": 2,
+    "epsilon": 0.5954018687826107,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 259,
+    "success": false,
+    "total_reward": -12.06,
+    "steps": 8,
+    "epsilon": 0.5942110650450455,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 260,
+    "success": false,
+    "total_reward": -11.74,
+    "steps": 3,
+    "epsilon": 0.5930226429149554,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 261,
+    "success": true,
+    "total_reward": 12.620000000000001,
+    "steps": 4,
+    "epsilon": 0.5918365976291254,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 262,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.5906529244338672,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 263,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.5894716185849994,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 264,
+    "success": false,
+    "total_reward": -11.05,
+    "steps": 3,
+    "epsilon": 0.5882926753478295,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 265,
+    "success": false,
+    "total_reward": -11.79,
+    "steps": 4,
+    "epsilon": 0.5871160899971338,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 266,
+    "success": true,
+    "total_reward": 12.42,
+    "steps": 5,
+    "epsilon": 0.5859418578171396,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 267,
+    "success": false,
+    "total_reward": -12.76,
+    "steps": 15,
+    "epsilon": 0.5847699741015053,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 268,
+    "success": false,
+    "total_reward": -12.47,
+    "steps": 11,
+    "epsilon": 0.5836004341533022,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 269,
+    "success": true,
+    "total_reward": 12.57,
+    "steps": 4,
+    "epsilon": 0.5824332332849956,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 270,
+    "success": true,
+    "total_reward": 12.49,
+    "steps": 5,
+    "epsilon": 0.5812683668184256,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 271,
+    "success": true,
+    "total_reward": 12.08,
+    "steps": 7,
+    "epsilon": 0.5801058300847888,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 272,
+    "success": false,
+    "total_reward": -11.72,
+    "steps": 3,
+    "epsilon": 0.5789456184246192,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 273,
+    "success": false,
+    "total_reward": -11.46,
+    "steps": 8,
+    "epsilon": 0.5777877271877699,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 274,
+    "success": false,
+    "total_reward": -12.02,
+    "steps": 13,
+    "epsilon": 0.5766321517333944,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 275,
+    "success": true,
+    "total_reward": 12.889999999999999,
+    "steps": 2,
+    "epsilon": 0.5754788874299277,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 276,
+    "success": false,
+    "total_reward": -11.41,
+    "steps": 6,
+    "epsilon": 0.5743279296550678,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 277,
+    "success": false,
+    "total_reward": -13.97,
+    "steps": 36,
+    "epsilon": 0.5731792737957577,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 278,
+    "success": false,
+    "total_reward": -11.5,
+    "steps": 1,
+    "epsilon": 0.5720329152481661,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 279,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.5708888494176698,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 280,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.5697470717188344,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 281,
+    "success": false,
+    "total_reward": -11.120000000000001,
+    "steps": 4,
+    "epsilon": 0.5686075775753967,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 282,
+    "success": false,
+    "total_reward": -10.9,
+    "steps": 1,
+    "epsilon": 0.5674703624202461,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 283,
+    "success": false,
+    "total_reward": -12.47,
+    "steps": 12,
+    "epsilon": 0.5663354216954055,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 284,
+    "success": false,
+    "total_reward": -12.69,
+    "steps": 15,
+    "epsilon": 0.5652027508520147,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 285,
+    "success": false,
+    "total_reward": -12.27,
+    "steps": 8,
+    "epsilon": 0.5640723453503106,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 286,
+    "success": true,
+    "total_reward": 12.82,
+    "steps": 2,
+    "epsilon": 0.56294420065961,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 287,
+    "success": false,
+    "total_reward": -11.41,
+    "steps": 7,
+    "epsilon": 0.5618183122582908,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 288,
+    "success": false,
+    "total_reward": -11.79,
+    "steps": 4,
+    "epsilon": 0.5606946756337743,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 289,
+    "success": false,
+    "total_reward": -11.360000000000001,
+    "steps": 6,
+    "epsilon": 0.5595732862825067,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 290,
+    "success": true,
+    "total_reward": 12.889999999999999,
+    "steps": 2,
+    "epsilon": 0.5584541397099416,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 291,
+    "success": false,
+    "total_reward": -11.8,
+    "steps": 1,
+    "epsilon": 0.5573372314305217,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 292,
+    "success": false,
+    "total_reward": -11.5,
+    "steps": 1,
+    "epsilon": 0.5562225569676608,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 293,
+    "success": true,
+    "total_reward": 13.0,
+    "steps": 1,
+    "epsilon": 0.5551101118537255,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 294,
+    "success": false,
+    "total_reward": -12.13,
+    "steps": 8,
+    "epsilon": 0.553999891630018,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 295,
+    "success": false,
+    "total_reward": -11.96,
+    "steps": 6,
+    "epsilon": 0.5528918918467579,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 296,
+    "success": true,
+    "total_reward": 12.28,
+    "steps": 6,
+    "epsilon": 0.5517861080630644,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 297,
+    "success": true,
+    "total_reward": 12.889999999999999,
+    "steps": 2,
+    "epsilon": 0.5506825358469383,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 298,
+    "success": false,
+    "total_reward": -11.5,
+    "steps": 1,
+    "epsilon": 0.5495811707752444,
+    "maze_size": 5,
+    "holes_count": 4
+  },
+  {
+    "episode": 299,
+    "success": false,
+    "total_reward": -12.01,
+    "steps": 7,
+    "epsilon": 0.5484820084336939,
+    "maze_size": 5,
+    "holes_count": 4
+  }
+]
